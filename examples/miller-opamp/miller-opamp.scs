@@ -58,7 +58,7 @@ CC (z out) capacitor c=3p
 //   /* the block symbol drawn for the instances of miller2: the inverting input on top */
 //   # @SET-SYMBOL(terminals=[[1, "inp"], [2, "inn"], [3, "out"], [4, "vp"], [5, "vn"]]) $OPAMP_INVERTED_SUPPLY
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ec9afde8cb1482fc.123e5ad0434d3a61", numbering="7ae55d03908d464d") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ec9afde8cb1482fc.123e5ad0434d3a61", circuit="6f4286e74f481fe2", numbering="63160ef73d5bc05d") {
 //   %ground_stub_M8_s = $GROUND_STUB @ATTACH(gap=3) #M8::s;
 //   %ground_stub_M5_s = $GROUND_STUB @ATTACH(gap=3) #M5::s;
 //   %ground_stub_M7_s = $GROUND_STUB @ATTACH(gap=3) #M7::s;
@@ -192,7 +192,7 @@ CL (out 0) capacitor c=2p
 //   /* only the sources and the load are turned */
 //   %upright_parts = {#VDD #VIN #CL} @ORIENT("R0");
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:2083aee99bd9d85e.023cf5e5921e0ac5") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:2cec0b576ecaa71a.023cf5e5921e0ac5", circuit="fb83bae20539703b") {
 //   %ground_stub_VDD_n = $GROUND_STUB @ATTACH(gap=3) #VDD::n;
 //   %ground_stub_VIN_n = $GROUND_STUB @ATTACH(gap=3) #VIN::n;
 //   %ground_stub_XU1_vn = $GROUND_STUB @ATTACH(gap=3) #XU1::vn;

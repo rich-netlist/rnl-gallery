@@ -76,7 +76,7 @@ core.terminate();
 
 writeFileSync(join(outDir, "index.json"), JSON.stringify({ format: 1, generated: new Date().toISOString(), entries: index }, null, 2) + "\n");
 writeFileSync(join(outDir, ".nojekyll"), "");
-writeFileSync(join(outDir, "index.html"), `<!doctype html><meta charset="utf-8"><title>RNL gallery data</title><p>Data for the <a href="https://rich-netlist.github.io/rnl/gallery.html">RNL gallery</a>: <a href="index.json">index.json</a>. Source: <a href="https://github.com/rich-netlist/rnl-gallery">rich-netlist/rnl-gallery</a>.</p>\n`);
+writeFileSync(join(outDir, "index.html"), `<!doctype html><meta charset="utf-8"><title>RNL gallery data</title><p>Data for the <a href="https://rich-netlist.github.io/rnl/en/gallery.html">RNL gallery</a>: <a href="index.json">index.json</a>. Source: <a href="https://github.com/rich-netlist/rnl-gallery">rich-netlist/rnl-gallery</a>.</p>\n`);
 if (failures.length) {
   console.error(`\n${failures.length} of ${wanted.length} entries failed: ${failures.map((f) => f.id).join(", ")}`);
   process.exit(1);

@@ -23,7 +23,7 @@ E1 out 0 inp inn 1e5
 *   %input_order = {%p_inp %p_inn} @ORDER("top-to-bottom");
 *   # @SET-SYMBOL(terminals=[[1, "inp"], [2, "inn"], [3, "out"]]) $OPAMP
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:1c9b1d871db7dfed.724f97e222e80040") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:1c9b1d871db7dfed.724f97e222e80040", circuit="cf34c8a3938e66db") {
 *   %ground_stub_E1_n = $GROUND_STUB @ATTACH(gap=3) #E1::n;
 *   #E1 @PLACE(11, 1) => @ORIENT("R0");
 *   %p_inp @PLACE(1, 2) => @ORIENT("R0");
@@ -95,7 +95,7 @@ XEA y x vg opamp
 *   /* the supply source is turned */
 *   %supply_orient = {#VDD} @ORIENT("R0");
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:028662fe228b8f05.5a8ba1bea1a840fb", numbering="0c944fb883d19335") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:028662fe228b8f05.5a8ba1bea1a840fb", circuit="99793c40b01790ba", numbering="8e3ab60a50859622") {
 *   %ground_stub_VDD_n = $GROUND_STUB @ATTACH(gap=3) #VDD::n;
 *   %supply_stub_VDD_p = $SUPPLY_STUB @ATTACH(gap=3) #VDD::p;
 *   %supply_stub_MP1_s = $SUPPLY_STUB @ATTACH(gap=3) #MP1::s;

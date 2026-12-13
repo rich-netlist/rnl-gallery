@@ -75,7 +75,7 @@ MT2 (s2 vb vss vss) nch w=30u l=0.3u
 //   };
 //   # @SET-SYMBOL $CTLE_SYM
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ea3416f6d5825c9f.a50ff5d245a6be38", numbering="26b3c2dde745d01c") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ea3416f6d5825c9f.a50ff5d245a6be38", circuit="551c8d4ef37f8276", numbering="4cc80e065666bfe9") {
 //   %ground_stub_MT1_s = $GROUND_STUB @ATTACH(gap=3) #MT1::s;
 //   %ground_stub_MT2_s = $GROUND_STUB @ATTACH(gap=3) #MT2::s;
 //   %supply_stub_RD1_p = $SUPPLY_STUB @ATTACH(gap=3) #RD1::p;
@@ -185,7 +185,7 @@ CLD (outp outn) capacitor c=50f
 //   /* only the amplifier, the sources and the load are oriented */
 //   %upright_parts = {#X1 #VIP #VIN #CLD #VDD #VB} @ORIENT("R0");
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:de1e94840bd8705c.6bfa8c77b26a3be4") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:de1e94840bd8705c.6bfa8c77b26a3be4", circuit="cff3f28b1dc830c5") {
 //   %ground_stub_VDD_n = $GROUND_STUB @ATTACH(gap=3) #VDD::n;
 //   %ground_stub_VB_n = $GROUND_STUB @ATTACH(gap=3) #VB::n;
 //   %ground_stub_VIP_n = $GROUND_STUB @ATTACH(gap=3) #VIP::n;
