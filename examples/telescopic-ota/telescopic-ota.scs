@@ -86,7 +86,7 @@ M9 (tail vbt vss vss) nch w=20u l=1u
 //   };
 //   # @SET-SYMBOL $TELESCOPIC_SYM
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:180288471dbda919.1965677fb5dbf2db", numbering="914b53c3b2d887eb") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:180288471dbda919.1965677fb5dbf2db", circuit="18d18132e536c1f8", numbering="65ff39dfe1a3f0ca") {
 //   %ground_stub_M9_s = $GROUND_STUB @ATTACH(gap=3) #M9::s;
 //   %supply_stub_M7_s = $SUPPLY_STUB @ATTACH(gap=3) #M7::s;
 //   %supply_stub_M8_s = $SUPPLY_STUB @ATTACH(gap=3) #M8::s;
@@ -208,7 +208,7 @@ CL (out 0) capacitor c=2p
 //   /* only the sources and the load are oriented */
 //   %upright_parts = {#VDD #VIP #VIN #VBT #VBN #VBP #CL} @ORIENT("R0")
 // }
-// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:53458283e7e09dce.0b11fdc313c11a39") {
+// @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:53458283e7e09dce.0b11fdc313c11a39", circuit="5735bc6a71dfb5dd") {
 //   %ground_stub_VDD_n = $GROUND_STUB @ATTACH(gap=3) #VDD::n;
 //   %ground_stub_VBN_n = $GROUND_STUB @ATTACH(gap=3) #VBN::n;
 //   %ground_stub_VBP_n = $GROUND_STUB @ATTACH(gap=3) #VBP::n;

@@ -35,7 +35,7 @@ VOCM cm 0 DC 0.9
 *   /* the common-mode source's pin 1 faces left, to the amplifier */
 *   %vocm_pin_orient = #VOCM:1 @ORIENT("left");
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:741cb732473b6df4.f6af5a8de882caf7", numbering="5eed9a9fbb9f16ca") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:741cb732473b6df4.f6af5a8de882caf7", circuit="ebd6c91d5f778e59", numbering="8beb2e28e7ba941c") {
 *   %ground_stub_VOCM_n = $GROUND_STUB @ATTACH(gap=3) #VOCM::n;
 *   %rt1 = (3, 17);
 *   %rt2 = (2, 1);
@@ -141,7 +141,7 @@ CLD outp outn 0.5p
 *   %clock_order = {#VCM #VP1 #VP1E #VP2} @ORDER("left-to-right");
 *   %clock_distance = {{#VCM #VP1 #VP1E #VP2} #MS6} @DISTANCE("bottom-to-top", min=4);
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:c69e7956345a50fd.8da8d1f8b394fc2d", numbering="eae47c81e94910b8") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:60fe299c3dc130a5.8da8d1f8b394fc2d", circuit="e06b289283a5e949", numbering="4bc410837babc3f9") {
 *   %ground_stub_VCM_n = $GROUND_STUB @ATTACH(gap=3) #VCM::n;
 *   %ground_stub_VP1_n = $GROUND_STUB @ATTACH(gap=3) #VP1::n;
 *   %ground_stub_VP1E_n = $GROUND_STUB @ATTACH(gap=3) #VP1E::n;

@@ -75,7 +75,7 @@ M5 tail vbias vss vss nch W=8u L=1u
 *   };
 *   # @SET-SYMBOL $PREAMP_SYM
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ee1b59b00880997d.da88336667992d41", numbering="19e7479afe485497") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:ee1b59b00880997d.da88336667992d41", circuit="2be16770c79efa7a", numbering="04f0eaf0fb5bd7e4") {
 *   %ground_stub_M5_s = $GROUND_STUB @ATTACH(gap=3) #M5::s;
 *   %supply_stub_M3_s = $SUPPLY_STUB @ATTACH(gap=3) #M3::s;
 *   %supply_stub_M4_s = $SUPPLY_STUB @ATTACH(gap=3) #M4::s;
@@ -223,7 +223,7 @@ MS4 q clk vdd vdd pch W=2u L=0.18u
 *   };
 *   # @SET-SYMBOL $LATCH_SYM
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:00158e493a08bdd7.9734220fcff11042", numbering="f464810c83b5d9a3") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:00158e493a08bdd7.9734220fcff11042", circuit="352ddc2ec865a008", numbering="8ee12c4b1e881062") {
 *   %ground_stub_M0_s = $GROUND_STUB @ATTACH(gap=3) #M0::s;
 *   %supply_stub_M5_s = $SUPPLY_STUB @ATTACH(gap=3) #M5::s;
 *   %supply_stub_M6_s = $SUPPLY_STUB @ATTACH(gap=3) #M6::s;
@@ -399,7 +399,7 @@ VIN inn 0 DC 0.895
 *   /* only the sources, the loads and the stages are oriented */
 *   %upright_parts = {#XPRE1 #XPRE2 #XL #VIP #VIN #CL1 #CL2 #VDD #VB #VCLK} @ORIENT("R0");
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:8cd10070778ac26e.473fdd1334e62618", numbering="1b1f934abea976ef") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:8cd10070778ac26e.473fdd1334e62618", circuit="6487e5ce0df6cf44", numbering="255562634ef5a833") {
 *   %ground_stub_XPRE1_vss = $GROUND_STUB @ATTACH(gap=3) #XPRE1:vss;
 *   %ground_stub_XPRE2_vss = $GROUND_STUB @ATTACH(gap=3) #XPRE2:vss;
 *   %ground_stub_XL_vss = $GROUND_STUB @ATTACH(gap=3) #XL:vss;

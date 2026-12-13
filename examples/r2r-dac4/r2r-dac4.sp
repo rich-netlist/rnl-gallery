@@ -34,7 +34,7 @@ RS3 n2 out 1k
 *   /* from the termination at the LSB end, through the legs, to the output at the MSB end */
 *   %ladder_order = {#RT %leg0 %leg1 %leg2 %leg3 %pout} @ORDER("left-to-right");
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:e60088d00d58be81.c845985edb2878bc", numbering="4bbe8b8e75cbdfc5") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:d9782824b468e76f.c845985edb2878bc", circuit="1e086839eb8aafd8", numbering="77eeefa8e3c38d31") {
 *   %ground_stub_VB0_n = $GROUND_STUB @ATTACH(gap=3) #VB0::n;
 *   %ground_stub_VB1_n = $GROUND_STUB @ATTACH(gap=3) #VB1::n;
 *   %ground_stub_VB2_n = $GROUND_STUB @ATTACH(gap=3) #VB2::n;

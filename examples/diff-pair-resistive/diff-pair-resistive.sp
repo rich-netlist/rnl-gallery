@@ -42,7 +42,7 @@ ITAIL tail 0 DC 100u
 *   /* only the supply, the input source and the tail source are oriented */
 *   %upright_parts = {#VDD #VIP #ITAIL} @ORIENT("R0")
 * }
-* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:85bf1f81000fa4af.07ad5fc0c2e52bf1", numbering="b61c569796575860") {
+* @RNL(type="generated", priority="high", author="rnl-solver 0.1", hash="sig2:85bf1f81000fa4af.07ad5fc0c2e52bf1", circuit="e9efac12301e35d2", numbering="598b47bafb3b82dd") {
 *   %ground_stub_VDD_n = $GROUND_STUB @ATTACH(gap=3) #VDD::n;
 *   %ground_stub_VIP_n = $GROUND_STUB @ATTACH(gap=3) #VIP::n;
 *   %ground_stub_VIN_n = $GROUND_STUB @ATTACH(gap=3) #VIN::n;
